@@ -1,0 +1,131 @@
+{
+  "items": [
+    {
+      "id": 1,
+      "userGroupName": "Admin Group",
+      "users": [
+        {
+          "id": 1,
+          "userName": "admin01",
+          "firstName": "John",
+          "lastName": "Doe",
+          "middleName": "A",
+          "description": "System administrator"
+        },
+        {
+          "id": 2,
+          "userName": "admin02",
+          "firstName": "Jane",
+          "lastName": "Smith",
+          "middleName": "B",
+          "description": "Backup admin"
+        }
+      ],
+      "moduleList": [
+        {
+          "id": 1,
+          "groupName": "201 Files",
+          "modules": [
+            {
+              "id": 101,
+              "moduleName": "Employee Management",
+              "groupId": 1,
+              "canCreate": true,
+              "canEdit": true,
+              "canCancel": false,
+              "canPrint": false,
+              "canBehalf": false,
+              "access": ["Create", "Edit"]
+            },
+            {
+              "id": 102,
+              "moduleName": "Employee Benefits",
+              "groupId": 1,
+              "canCreate": true,
+              "canEdit": false,
+              "canCancel": true,
+              "canPrint": false,
+              "canBehalf": false,
+              "access": ["Create", "Edit"]
+            }
+          ]
+        },
+        {
+          "id": 2,
+          "groupName": "Timekeeping",
+          "modules": [
+            {
+              "id": 201,
+              "moduleName": "Employee Time Record",
+              "groupId": 2,
+              "canCreate": true,
+              "canEdit": true,
+              "canCancel": true,
+              "canPrint": true,
+              "canBehalf": false,
+              "access": ["Create"]
+            },
+            {
+              "id": 202,
+              "moduleName": "Leave Adjustments",
+              "groupId": 2,
+              "canCreate": false,
+              "canEdit": true,
+              "canCancel": false,
+              "canPrint": true,
+              "canBehalf": false,
+              "access": ["Create", "Edit", "Remove"]
+            }
+          ]
+        }
+      ],
+      "description": "Group with full administrative privileges",
+      "userCount": 2,
+      "referenceGroup": "",
+      "dateCreated": "2025-11-04T10:00:00Z",
+      "lastModified": "2025-11-04T12:00:00Z",
+      "createdBy": "system",
+      "status": "Active"
+    },
+    {
+      "id": 2,
+      "userGroupName": "Finance Team",
+      "users": [
+        {
+          "id": 3,
+          "userName": "finance01",
+          "firstName": "Alice",
+          "lastName": "Johnson",
+          "middleName": "C",
+          "description": "Accountant"
+        }
+      ],
+      "moduleList": [
+        {
+          "id": 3,
+          "groupName": "Payroll",
+          "modules": [
+            {
+              "id": 301,
+              "moduleName": "Income Deduction",
+              "groupId": 3,
+              "canCreate": true,
+              "canEdit": true,
+              "canCancel": false,
+              "canPrint": true,
+              "canBehalf": false,
+              "access": ["Create", "Edit", "Remove"]
+            }
+          ]
+        }
+      ],
+      "description": "Handles financial reports and budgets",
+      "userCount": 1,
+      "referenceGroup": "REF-FIN",
+      "dateCreated": "2025-11-01T09:00:00Z",
+      "lastModified": "2025-11-03T15:30:00Z",
+      "createdBy": "admin01",
+      "status": "Active"
+    }
+  ]
+}

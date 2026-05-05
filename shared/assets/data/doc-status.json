@@ -1,0 +1,24 @@
+{
+  "docStatus": {
+    "filed": {
+      "id": 1,
+      "label": "Filed"
+    },
+    "reviewed": {
+      "id": 4,
+      "label": "Reviewed"
+    },
+    "approved": {
+      "id": 2,
+      "label": "Approved"
+    },
+    "cancelled": {
+      "id": 3,
+      "label": "Cancelled"
+    },
+    "posted": {
+      "id": 11,
+      "label": "Posted"
+    }
+  }
+}

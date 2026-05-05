@@ -1,0 +1,74 @@
+{
+  "items": [
+    {
+      "id": 1,
+      "code": "APP-001",
+      "employeeName": "John Doe",
+      "departmentName": "Finance",
+      "designation": "Senior Accountant",
+      "roleType": "Approver",
+      "employeeList": [
+        {
+          "id": 1,
+          "employeeCode": "EMP-1001",
+          "employeeName": "Jane Smith",
+          "department": "Finance",
+          "designation": "Accountant",
+          "schedulerName": "REV-9001 - Mark Lewis"
+        },
+        {
+          "id": 2,
+          "employeeCode": "EMP-1002",
+          "employeeName": "Robert Brown",
+          "department": "Finance",
+          "designation": "Junior Accountant",
+          "schedulerName": "REV-9001 - Mark Lewis"
+        }
+      ],
+      "employeeCount": 2,
+      "dateCreated": "2025-10-01T09:30:00Z",
+      "lastModified": "2025-10-15T14:45:00Z",
+      "createdBy": "admin_user",
+      "status": "Probationary"
+    },
+    {
+      "id": 2,
+      "code": "APP-002",
+      "employeeName": "Alice Johnson",
+      "departmentName": "Human Resources",
+      "designation": "HR Manager",
+      "roleType": "Reviewer",
+      "employeeList": [
+        {
+          "id": 1,
+          "employeeCode": "EMP-1001",
+          "employeeName": "Jane Smith",
+          "department": "Finance",
+          "designation": "Accountant",
+          "schedulerName": "REV-9001 - Mark Lewis"
+        },
+        {
+          "id": 2,
+          "employeeCode": "EMP-1002",
+          "employeeName": "Robert Brown",
+          "department": "Finance",
+          "designation": "Junior Accountant",
+          "schedulerName": "REV-9001 - Mark Lewis"
+        },
+        {
+          "id": 3,
+          "employeeCode": "EMP-1002",
+          "employeeName": "Robert Brown",
+          "department": "Finance",
+          "designation": "Junior Accountant",
+          "schedulerName": "REV-9001 - Mark Lewis"
+        }
+      ],
+      "employeeCount": 3,
+      "dateCreated": "2025-09-20T11:00:00Z",
+      "lastModified": "2025-10-10T16:20:00Z",
+      "createdBy": "super_admin",
+      "status": "Regular"
+    }
+  ]
+}

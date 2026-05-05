@@ -1,0 +1,20 @@
+{
+  "zipCode": [
+    {
+      "id": "1",
+      "code": "NCRMN001",
+      "region": "METRO MANILA / NATIONAL CAPITAL REGION (NCR)",
+      "city": "Manila",
+      "barangay": "Manila CPO - Ermita",
+      "zipCode": "1000"
+    },
+    {
+      "id": "2",
+      "code": "NCRMN002",
+      "region": "METRO MANILA / NATIONAL CAPITAL REGION (NCR)",
+      "city": "Manila",
+      "barangay": "Quiapo",
+      "zipCode": "1001"
+    }
+  ]
+}

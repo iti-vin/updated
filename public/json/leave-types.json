@@ -1,0 +1,16 @@
+[
+  { "value": 6, "name": "VACATION LEAVE", "code": "VL" },
+  { "value": 3, "name": "SICK LEAVE", "code": "SL" },
+  { "value": 2, "name": "EMERGENCY LEAVE", "code": "EL" },
+  { "value": 1, "name": "BIRTHDAY LEAVE", "code": "BDL" },
+  { "value": 8, "name": "BEREAVEMENT LEAVE", "code": "BL" },
+  { "value": 7, "name": "PATERNITY LEAVE", "code": "PL" },
+  { "value": 7, "name": "MATERNITY LEAVE", "code": "ML" },
+  { "value": 6, "name": "MAGNA CARTA", "code": "MC" },
+  { "value": 7, "name": "SINGLE PARENT LEAVE", "code": "SPL" },
+  { "value": 7, "name": "COMPENSATORY TIME OFF", "code": "CTO" },
+  { "value": 1, "name": "SSS ALLOCATION LEAVE", "code": "SAL" },
+  { "value": 7, "name": "SERVICE INCENTIVE LEAVE", "code": "SIL" },
+  { "value": 7, "name": "LEAVE WITHOUT PAY", "code": "LWP" },
+  { "value": 7, "name": "HOME LEAVE", "code": "HL" }
+]

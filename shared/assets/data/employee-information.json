@@ -1,0 +1,48 @@
+{
+  "sectionTitle": {
+    "personal": "Personal Information",
+    "job": "Job Information"
+  },
+  "section": {
+    "personal": {
+      "key": "PersonalInformation",
+      "label": "Personal Information"
+    },
+    "identification": {
+      "key": "Identification",
+      "label": "Identification"
+    },
+    "family": {
+      "key": "Family",
+      "label": "Family Information"
+    },
+    "contacts": {
+      "key": "Contacts",
+      "label": "Family Information"
+    },
+    "educationalAttainment": {
+      "key": "EducationalAttainment",
+      "label": "Educational Attainment"
+    },
+    "employmentHistory": {
+      "key": "EmploymentHistory",
+      "label": "Employment History"
+    },
+    "jobInformation": {
+      "key": "JobInformation",
+      "label": "Job Information"
+    },
+    "timekeeping": {
+      "key": "Timekeeping",
+      "label": "Timekeeping"
+    },
+    "payroll": {
+      "key": "Payroll",
+      "label": "Payroll"
+    },
+    "additionalFiles": {
+      "key": "AdditionalFiles",
+      "label": "Additional Files"
+    }
+  }
+}

@@ -1,0 +1,33 @@
+:root {
+  --text: #6d6d6d;
+  --border: #a8a8a8;
+  --disabledText: #969696;
+  --disabledBg: #eeeeee;
+  --white: #ffff;
+}
+.label {
+  @apply text-[var(--text)] font-medium text-base leading-4 mb-2;
+}
+.input {
+  @apply rounded-lg text-base border border-[#cfd5da];
+}
+
+/* Focus */
+.input:focus-within {
+  @apply border-blue-500;
+}
+
+.input::placeholder {
+  @apply text-[#a8a8a8] font-medium;
+  @apply border border-[var(--border)] rounded-lg  py-[11.5px] leading-[21px] font-medium;
+}
+.enableInput {
+  @apply bg-[var(--white)] text-[#6D6D6D];
+}
+.disabledInput {
+  @apply bg-[var(--disabledBg)] text-[var(--disabledText)];
+}
+
+.input[aria-invalid="true"] {
+  @apply !border-[var(--border-error)];
+}

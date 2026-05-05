@@ -1,0 +1,22 @@
+{
+  "actionBtn": {
+    "confirm": "Confirm",
+    "cancel": "Cancel",
+    "discard": "Discard",
+    "back": "Back",
+    "discardRequest": "Discard Request",
+    "continueEditing": "Continue Editing",
+    "keepEditing": "Keep Editing"
+  },
+  "title": {
+    "cancelRequest": "Cancel Request?",
+    "discardRequest": "Discard Request?",
+    "updateRequest": "Update Request?",
+    "submitRequest": "Submit Request?",
+    "endorseRequest": "Endorse Request?",
+    "approveRequest": "Approve Request?",
+    "batchEndorse": "Batch Endorse?",
+    "batchCancel": "Batch Cancel?",
+    "batchApprove": "Batch Approve?"
+  }
+}

@@ -1,0 +1,25 @@
+:root {
+  --text: #6d6d6d;
+  --border: #ced4da;
+  --disabledText: #969696;
+  --disabledBg: #eeeeee;
+  --white: #ffff;
+}
+.label {
+  @apply text-[var(--text)] font-medium text-[15px] leading-5 mb-2;
+}
+.inputBox {
+  @apply border border-[#ced4da] rounded-lg px-4 py-[12px] font-medium text-base flex items-center;
+}
+.enableInput {
+  @apply bg-[var(--white)];
+}
+.disabledInput {
+  @apply bg-[var(--disabledBg)];
+}
+.enableLabel {
+  @apply text-[var(--text)] font-medium text-base leading-none;
+}
+.disabledLabel {
+  @apply text-[var(--disabledText)] leading-none;
+}

@@ -1,0 +1,59 @@
+{
+  "items": [
+    {
+      "id": 1,
+      "branchId": "B001",
+      "branchName": "Head Office"
+    },
+    {
+      "id": 2,
+      "branchId": "B002",
+      "branchName": "Cebu Branch"
+    },
+    {
+      "id": 50,
+      "branchId": "B050",
+      "branchName": "Davao Branch"
+    },
+    {
+      "id": 67,
+      "branchId": "B067",
+      "branchName": "Taguig Branch"
+    },
+    {
+      "id": 68,
+      "branchId": "B068",
+      "branchName": "Makati Branch"
+    },
+    {
+      "id": 71,
+      "branchId": "B071",
+      "branchName": "Cagayan Branch"
+    },
+    {
+      "id": 74,
+      "branchId": "B074",
+      "branchName": "Iloilo Branch"
+    },
+    {
+      "id": 76,
+      "branchId": "B076",
+      "branchName": "Bacolod Branch"
+    },
+    {
+      "id": 80,
+      "branchId": "B080",
+      "branchName": "Baguio Branch"
+    },
+    {
+      "id": 85,
+      "branchId": "B085",
+      "branchName": "Zamboanga Branch"
+    },
+    {
+      "id": 100,
+      "branchId": "B100",
+      "branchName": "General Santos Branch"
+    }
+  ]
+}

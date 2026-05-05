@@ -1,0 +1,10 @@
+{
+  "discard": {
+    "edit": "There are unsaved changes. Discarding will remove all changes.",
+    "create": "This request hasn’t been submitted. Discarding will remove all entered data."
+  },
+  "discardTitle": {
+    "edit": "Discard Changes",
+    "create": "Discard Request"
+  }
+}

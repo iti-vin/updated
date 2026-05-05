@@ -1,0 +1,10 @@
+{
+  "attainment": [
+    { "id": 1, "name": "High School" },
+    { "id": 2, "name": "College" },
+    { "id": 3, "name": "Bachelor's Degree" },
+    { "id": 4, "name": "Master's Degree" },
+    { "id": 5, "name": "Senior High School" },
+    { "id": 6, "name": "Vocational" }
+  ]
+}

@@ -1,0 +1,82 @@
+{
+  "RECORDS": [
+    { "label": "ATTENDANCE", "path": "/record/attendance", "id": 1, "icon": "IconCalendarTime" },
+    { "label": "LOAN LEDGER", "path": "/record/loan-ledger", "id": 2, "icon": "IconCalculator" },
+    { "label": "PAYSLIP", "path": "/record/payslip", "id": 3, "icon": "IconNotes" }
+  ],
+  "menu": [
+    { "label": "COS", "path": "/change-schedule", "id": 1, "icon": "IconCalendarEvent", "key": "COS" },
+    { "label": "LEAVE", "path": "/leave", "id": 2, "icon": "IconBriefcase", "key": "LEAVE" },
+    {
+      "label": "OFFICIAL BUSINESS",
+      "path": "/official-business",
+      "id": 3,
+      "icon": "IconBuildings",
+      "key": "OFFICIAL_BUSINESS"
+    },
+    { "label": "MISSED LOG", "path": "/missed-log", "id": 4, "icon": "IconClockX", "key": "MISSED_LOG" },
+    { "label": "OVERTIME", "path": "/overtime", "id": 5, "icon": "IconClockPlay", "key": "OVERTIME" },
+    { "label": "OFFSET", "path": "/offset", "id": 6, "icon": "IconAlarm", "key": "OFFSET" },
+    { "label": "CTO", "path": "/compensatory-timeoff", "id": 7, "icon": "IconCalendarTime", "key": "CTO" }
+  ],
+  "main": [
+    { "label": "DASHBOARD", "path": "/dashboard", "id": 1, "icon": "IconLayoutDashboard" },
+    { "label": "CALENDAR", "path": "/calendar", "id": 2, "icon": "IconCalendarMonth" }
+  ],
+  "EMPLOYEE MANANGEMENT": [
+    {
+      "id": 1,
+      "label": "201 FILES",
+      "path": "/employee-management/201-files",
+      "icon": "IconUsersGroup"
+    },
+    {
+      "id": 2,
+      "label": "ONBOARDING",
+      "path": "/employee-management/onboarding",
+      "icon": "IconFileExport"
+    }
+  ],
+  "201 FILES": [
+    { "label": "EMPLOYEE PROFILE", "path": "/201files/employee-list", "id": 1, "icon": "IconUsersGroup" },
+    { "label": "EMPLOYEE RECORD", "path": "/201files/employee-record", "id": 2, "icon": "IconFolderRoot" },
+    { "label": "EMPLOYEE BENEFITS", "path": "/201files/employee-benefits", "id": 3, "icon": "IconUserDollar" },
+    { "label": "EMPLOYEE MOVEMENT", "path": "/201files/employee-movement", "id": 4, "icon": "IconSitemap" },
+    { "label": "ONBOARDING", "path": "/201files/oonboarding", "id": 5, "icon": "IconFolderCheck" }
+  ],
+  "TIMEKEEPING": [
+    { "label": "EMPLOYEE TIME RECORD", "path": "/timekeeping/employee-list", "id": 1, "icon": "IconFileReport" },
+    { "label": "LEAVE ADJUSTMENTS", "path": "/timekeeping/leave-adjustments", "id": 2, "icon": "IconReplace" },
+    { "label": "PROCESS TIMEKEEPING", "path": "/timekeeping/process-timekeeping", "id": 3, "icon": "IconProgressDown" },
+    { "label": "WORK SCHEDULE", "path": "/timekeeping/work-schedule", "id": 4, "icon": "IconClock2" },
+    { "label": "CUTOFF PERIOD", "path": "/cutoff", "id": 5, "icon": "IconClock2" },
+    { "label": "HOLIDAY", "path": "/holiday", "id": 6, "icon": "IconClock2" },
+    { "label": "PAYROLL PARAMETER", "path": "/payroll-parameter", "id": 7, "icon": "IconClock2" },
+    { "label": "13 MONTH PROCESSING", "path": "/13th-month-processing", "id": 8, "icon": "IconClock2" },
+    { "label": "APPROVAL SETUP", "path": "/approval-setup", "id": 9, "icon": "IconClock2" },
+    { "label": "SCHEDULER SETUP", "path": "/scheduler-setup", "id": 10, "icon": "IconClock2" },
+    { "label": "USER GROUP", "path": "/user-group", "id": 11, "icon": "IconClock2" },
+    { "label": "USERS", "path": "/users", "id": 12, "icon": "IconClock2" }
+  ],
+  "PAYROLL": [
+    { "label": "LOAN APPLICATION", "path": "/payroll/loan-application", "id": 1, "icon": "IconCoins" },
+    { "label": "INCOME DEDUCTION", "path": "/payroll/income-deduction", "id": 2, "icon": "HandCoins" },
+    { "label": "FINAL PAY", "path": "/payroll/employee-movement", "id": 3, "icon": "IconCash" },
+    { "label": "13 MONTH PROCESS", "path": "/payroll/employee-movement", "id": 4, "icon": "IconCashRegister" },
+    { "label": "SERVICE CHARGE", "path": "/payroll/employee-movement", "id": 5, "icon": "IconMoneybag" },
+    { "label": "PAYROLL PROCESSING", "path": "/payroll/processing", "id": 6, "icon": "IconCalculator" },
+    { "label": "PAYROLL DISBURSEMENT", "path": "/payroll/disbursement", "id": 7, "icon": "IconDevicesDollar" }
+  ],
+  "REPORTS": [
+    { "label": "HUMAN RESOURCE", "path": "/reports/human-resource", "id": 1, "icon": "ChartColumn" },
+    { "label": "TIMEKEEPING", "path": "/reports/timekeeping", "id": 2, "icon": "IconChartInfographic" },
+    { "label": "PAYROLL", "path": "/reports/payroll", "id": 3, "icon": "IconFileChart" },
+    { "label": "GOVERNMENT", "path": "/reports/government", "id": 4, "icon": "IconChartHistogram" },
+    { "label": "BANK REPORT", "path": "/reports/bank-report", "id": 5, "icon": "SquareChartGantt" },
+    { "label": "SYSTEM", "path": "/reports/system", "id": 6, "icon": "IconChartLine" }
+  ],
+  "CONFIGURATIONS": [
+    { "label": "CUTOFF PERIOD", "path": "/cutoff", "id": 1, "icon": "IconClock2" },
+    { "label": "HOLIDAY", "path": "/holiday", "id": 2, "icon": "IconClock2" }
+  ]
+}

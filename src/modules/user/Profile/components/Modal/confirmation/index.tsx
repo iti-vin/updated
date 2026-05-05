@@ -1,0 +1,9 @@
+export { DiscardConfirmation } from "./DiscardConfirmation";
+export { UpdateAddressInfoConfirmation } from "./UpdateAddressInfoConfirmation";
+export { UpdateContactPersonsConfirmation } from "./UpdateContactPersonsConfirmation";
+export { UpdateDependentsConfirmation } from "./UpdateDependentsConfirmation";
+export { UpdateEducationalConfirmation } from "./UpdateEducationalConfirmation";
+export { UpdateEmploymentHistoryConfirmation } from "./UpdateEmploymentHistoryConfirmation";
+export { UpdateFamilyInfoConfirmation } from "./UpdateFamilyInfoConfirmation";
+export { UpdateOtherInfoConfirmation } from "./UpdateOtherInfoConfirmation";
+export { UpdatePersonalInfoConfirmation } from "./UpdatePersonalInfoConfirmation";

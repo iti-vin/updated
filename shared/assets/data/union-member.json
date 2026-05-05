@@ -1,0 +1,12 @@
+{
+  "unionMember": [
+    {
+      "id": 1,
+      "name": "Union"
+    },
+    {
+      "id": 2,
+      "name": "Non-Union"
+    }
+  ]
+}

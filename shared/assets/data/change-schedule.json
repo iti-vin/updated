@@ -1,0 +1,14 @@
+{
+  "systemPolicy": {
+    "changeSchedule": {
+      "dateRange": 7
+    }
+  },
+  "alertMessages": {
+    "overlapDate": "An existing COS filing is recorded for the following dates. Proceeding will overwrite the current record.",
+    "overlapDateOnBehalf": "has an existing COS filing recorded for the following dates. Proceeding will overwrite the current record."
+  },
+  "alertTitle": {
+    "warning": "Warning"
+  }
+}

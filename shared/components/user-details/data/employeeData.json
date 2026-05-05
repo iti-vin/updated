@@ -1,0 +1,16 @@
+{
+  "employeeDetails": {
+    "name": "Cooper, Jane D.",
+    "employeeStatus": "Probationary",
+    "code": "1111",
+    "accessNo": "00001",
+    "startDate": "Jul 8, 2025",
+    "regularizationDate": "June 10, 2025",
+    "endDate": "",
+    "designation": "UI/ UX Designer",
+    "department": "Information Technology",
+    "scheduler": "Penny Smith",
+    "reviewer": "Howard Wolowitz",
+    "approver": "William Grant"
+  }
+}

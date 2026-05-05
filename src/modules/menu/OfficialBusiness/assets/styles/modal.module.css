@@ -1,0 +1,21 @@
+:root {
+  --white: #ffff;
+  --primary: #559cda;
+  --border: #a8a8a8;
+  --text: #6d6d6d;
+  --bg: #eeeeee;
+}
+
+/* modal */
+.headerContainer {
+  @apply flex flex-row justify-between items-center mr-4;
+}
+.headerText {
+  @apply text-[var(--primary)] font-semibold text-[22px];
+}
+.iconGroup {
+  @apply flex flex-row items-center gap-4;
+}
+.iconBtn {
+  @apply bg-[var(--white)] hover:bg-[var(--white)] text-[var(--primary)] hover:text-[var(--primary)];
+}

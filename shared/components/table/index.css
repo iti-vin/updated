@@ -1,0 +1,39 @@
+.mantine-Table-thead .mantine-datatable-header {
+  /* color: #6d6d6d99;
+  font-weight: 600;
+  font-size: 15px; */
+}
+
+tbody .mantine-Table-tr.mantine-datatable-row .mantine-Table-td {
+  color: #00000099;
+  font-weight: 500;
+  font-size: 13px;
+}
+
+.mantine-DataTable-scrollArea {
+  scrollbar-gutter: stable;
+}
+
+.mantine-Checkbox-input {
+  border: 2px solid #9f9f9f;
+}
+
+.mantine-Table-td.mantine-datatable-row-selector-cell {
+  @apply bg-white;
+}
+
+.mantine-Checkbox-input:checked {
+  opacity: 1;
+}
+
+.mantine-ScrollArea-scrollbar[data-orientation="vertical"] {
+  top: var(--mantine-datatable-header-height, 40px);
+}
+
+.mantine-Table-td.mantine-datatable-row-expansion-cell {
+  @apply p-0;
+}
+
+.shared-datatable tbody tr:hover {
+  @apply bg-gray-100;
+}

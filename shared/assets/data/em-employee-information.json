@@ -1,0 +1,11 @@
+{
+  "title": "Employee Information",
+  "actionBtn": {
+    "batchUpload": "Batch Upload",
+    "createNew": "New Employee"
+  },
+  "segmentControlData": {
+    "grid": "grid",
+    "list": "list"
+  }
+}

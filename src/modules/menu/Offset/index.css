@@ -1,0 +1,22 @@
+.active {
+  @apply px-4 py-[13.5px] text-center bg-white rounded-lg text-[#559CDA] font-bold text-sm;
+}
+.inactive {
+  @apply px-4 py-[13.5px] text-center text-white font-medium text-sm;
+}
+
+.btn-view.mantine-Tabs-tab[role="tab"] {
+  @apply text-[#6d6d6d] font-semibold;
+}
+
+.btn-view.mantine-Tabs-tab[role="tab"]:hover {
+  @apply text-[#559cda] bg-transparent;
+}
+
+.btn-view.mantine-Tabs-tab[tabindex="0"] {
+  @apply text-[#559cda] font-semibold bg-[#E4F2F7];
+}
+
+.tabs-list.mantine-Tabs-list {
+  @apply bg-transparent;
+}

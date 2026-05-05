@@ -1,0 +1,31 @@
+:root {
+  --light: #d9d9d9;
+  --dark: #6d6d6d;
+}
+
+.lastPill .flexRow {
+  @apply border-r border-[--light];
+}
+
+.flexRow {
+  @apply flex flex-row items-center gap-[7px] pr-3;
+}
+
+.text {
+  @apply capitalize text-[#6D6D6D] font-semibold text-sm;
+}
+.pill {
+  border: 1px solid #a8a8a8;
+  background-color: #f5f5f5;
+  color: var(--dark) !important;
+}
+.iconBtn {
+  @apply bg-transparent hover:bg-transparent  h-6 w-6 text-[--dark] hover:text-[--dark];
+}
+.icon {
+  @apply stroke-[1.5px];
+}
+
+.boxDivider {
+  @apply pl-3 border-r border-[--var(--light)];
+}

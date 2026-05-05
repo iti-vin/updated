@@ -1,0 +1,15 @@
+:root {
+  --text: #969696;
+  --cardBg: #eeeeee;
+  --lighter: #cccccc;
+  --light: hsl(0, 0%, 66%);
+  --dark: #6d6d6d;
+  --primary: #559cda;
+}
+/* tab */
+.tabList {
+  @apply items-center h-[72px] sticky top-0 z-10 bg-white pb-4 text-[#969696] text-base font-semibold;
+}
+.tabTab {
+  @apply text-base text-[#969696] data-[active=true]:bg-white data-[active=true]:text-[#559CDA] data-[active=true]:font-semibold hover:data-[active=true]:bg-gray-50;
+}

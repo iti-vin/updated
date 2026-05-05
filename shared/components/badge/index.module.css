@@ -1,0 +1,13 @@
+:root {
+  --primary: #559cda;
+  --white: #ffff;
+}
+.badgeStyle {
+  @apply ml-2 text-xs leading-[18px] font-semibold px-[10px] rounded-[13px];
+}
+.badgeActive {
+  @apply bg-[var(--primary)] text-[var(--white)];
+}
+.badgeInActive {
+  @apply bg-[var(--white)] text-[var(--primary)];
+}

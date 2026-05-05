@@ -1,0 +1,71 @@
+{
+  "pendingReleaseItems": [
+    {
+      "employeeCode": "ITI-001",
+      "employeeName": "Castillo, Franchesca Nicole",
+      "amount": 10000,
+      "payDate": "August 25, 2025",
+      "paymentMode": "Bank",
+      "holdDate": "July 24, 2025",
+      "holdReason": "Resignation",
+      "status": "Pending Release"
+    },
+    {
+      "employeeCode": "ITI-001",
+      "employeeName": "Castillo, Franchesca Nicole",
+      "amount": 10000,
+      "payDate": "August 25, 2025",
+      "paymentMode": "Bank",
+      "holdDate": "July 24, 2025",
+      "holdReason": "Preventive Suspension",
+      "status": "Pending Release"
+    }
+  ],
+  "onHoldItems": [
+    {
+      "employeeCode": "ITI-001",
+      "employeeName": "Castillo, Franchesca Nicole",
+      "amount": 10000,
+      "payDate": "August 25, 2025",
+      "paymentMode": "Bank",
+      "holdDate": "July 24, 2025",
+      "holdReason": "Resignation",
+      "status": "On Hold"
+    },
+    {
+      "employeeCode": "ITI-001",
+      "employeeName": "Castillo, Franchesca Nicole",
+      "amount": 10000,
+      "payDate": "August 25, 2025",
+      "paymentMode": "Bank",
+      "holdDate": "July 24, 2025",
+      "holdReason": "Preventive Suspension",
+      "status": "On Hold"
+    }
+  ],
+  "releasedItems": [
+    {
+      "employeeCode": "ITI-001",
+      "employeeName": "Castillo, Franchesca Nicole",
+      "amount": 10000,
+      "payDate": "August 25, 2025",
+      "paymentMode": "Bank",
+      "holdDate": "July 24, 2025",
+      "holdReason": "Resignation",
+      "dateReleased": "August 10, 2025",
+      "status": "Released"
+    },
+    {
+      "employeeCode": "ITI-002",
+      "employeeName": "Castillo, Franchesca Nicole",
+      "amount": 10000,
+      "payDate": "August 25, 2025",
+      "paymentMode": "Bank",
+      "holdDate": "July 24, 2025",
+      "holdReason": "Preventive Suspension",
+      "dateReleased": "August 10, 2025",
+      "status": "Released"
+    }
+  ],
+  "total": 4
+}

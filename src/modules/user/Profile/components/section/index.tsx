@@ -1,0 +1,13 @@
+export { OtherInformation } from "./OtherInformation";
+export { Payroll } from "./Payroll";
+export { Salary } from "./Salary";
+export { JobInformation } from "./JobInformation";
+export { Timekeeping } from "./Timekeeping";
+export { EmploymentHistory } from "./EmploymentHistory";
+export { EducationalAttainment } from "./EducationalAttainment";
+export { Dependents } from "./Dependents";
+export { ContactPersons } from "./ContactPersons";
+export { FamilyInformation } from "./FamilyInformation";
+export { AddressInformation } from "./AddressInformation";
+export { IndentificationsInformation } from "./IdentificationsInformation";
+export { PersonalInformation } from "./PersonalInformation";

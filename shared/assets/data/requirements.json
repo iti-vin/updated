@@ -1,0 +1,11 @@
+{
+  "requirements": [
+    { "label": "NBI Clearance" },
+    { "label": "Barangay Clearance/Certificate" },
+    { "label": "2 valid ID" },
+    { "label": "Transcript of Records" },
+    { "label": "Diploma" },
+    { "label": "Certificate of Employment/s" },
+    { "label": "Birth Certificate" }
+  ]
+}

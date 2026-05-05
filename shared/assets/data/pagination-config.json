@@ -1,0 +1,9 @@
+{
+  "pageConfig": {
+    "page": 1,
+    "pageSize": 15,
+    "debounce": 300,
+    "filterType": "Name",
+    "pageTimeDecimal": 2
+  }
+}

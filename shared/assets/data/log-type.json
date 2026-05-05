@@ -1,0 +1,6 @@
+{
+  "logType": [
+    { "value": "1", "label": "Time In" },
+    { "value": "2", "label": "Time Out" }
+  ]
+}

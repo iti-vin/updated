@@ -1,0 +1,9 @@
+export const BASE_URL = `/dashboard/me`;
+export const PENDING_APPLICATIONS = `pending-applications`;
+export const LEAVE_BALANCES = `leave-balances`;
+export const WORK_HOURS = `work-hours`;
+export const WORK_DAYS = `work-days`;
+export const EVENTS = `holiday-and-announcements`;
+export const JSON_BASE_URL = `http://localhost:3001`;
+export const GET_ALL_CUTOFF_PERIOD = `maintenance/cut-offs`;
+export const TIME_RECORD = `employee-management/time-records/processed-time-records?Date=`;

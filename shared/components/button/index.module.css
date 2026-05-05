@@ -1,0 +1,43 @@
+.base {
+  @apply flex px-[15px]  items-center justify-center font-semibold rounded-md transition-colors focus:outline-none focus:ring-2 focus:ring-offset-2 disabled:opacity-60 disabled:pointer-events-none;
+}
+
+.custom-gradient {
+  background-image: linear-gradient(to right, var(--primary-blue), #7badff, #ffb58d, #ed8028);
+}
+
+/* variants */
+.gradient {
+  @apply border-none custom-gradient text-white;
+}
+.orange {
+  @apply bg-[#FF6266] text-white hover:bg-[#e65358];
+}
+.yellow {
+  @apply bg-yellow-500 text-white hover:bg-yellow-600;
+}
+.red {
+  @apply bg-red-500 text-white hover:bg-red-600;
+}
+.blue {
+  @apply bg-[var(--primary-blue)] text-white hover:bg-[var(--primary-blue)];
+}
+.dark {
+  @apply bg-white text-gray-800 border border-gray-300 hover:bg-black;
+}
+.ghost {
+  @apply bg-transparent text-gray-700 hover:bg-gray-500;
+}
+.outline {
+  @apply border bg-transparent hover:bg-transparent hover:text-black;
+}
+.outlineBlue {
+  @apply border-2 border-[var(--primary-blue)] text-[var(--primary-blue)] hover:bg-[var(--light-blue)] hover:text-[var(--primary-blue)] bg-white;
+}
+.outlineGray {
+  @apply border border-[var(--gray)] text-[var(--dark-gray)] hover:border-[var(--gray)] hover:text-[var(--dark-gray)] bg-white hover:bg-white;
+}
+
+.blueGhost {
+  @apply bg-transparent hover:bg-transparent text-[var(--primary-blue)] hover:text-[var(--ocean-blue)];
+}

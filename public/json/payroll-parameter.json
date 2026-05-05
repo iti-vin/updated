@@ -1,0 +1,146 @@
+{
+  "items": [
+    {
+      "id": 1,
+      "code": "PPAR001",
+      "name": "Payroll Parameter 1",
+      "payrollItemList": [
+        {
+          "id": 1,
+          "name": "Basic Salary",
+          "rate": "Daily",
+          "amount": 1500,
+          "period1": true,
+          "period2": true,
+          "sss": true,
+          "hdmf": true,
+          "phic": true,
+          "thmonth": true
+        },
+        {
+          "id": 2,
+          "name": "Overtime Pay",
+          "rate": "Hourly",
+          "amount": 250,
+          "period1": true,
+          "period2": true,
+          "sss": false,
+          "hdmf": false,
+          "phic": true,
+          "thmonth": false
+        },
+        {
+          "id": 3,
+          "name": "Night Differential",
+          "rate": "Hourly",
+          "amount": 100,
+          "period1": true,
+          "period2": true,
+          "sss": false,
+          "hdmf": false,
+          "phic": false,
+          "thmonth": false
+        },
+        {
+          "id": 4,
+          "name": "Holiday Pay",
+          "rate": "Daily",
+          "amount": 1800,
+          "period1": true,
+          "period2": false,
+          "sss": true,
+          "hdmf": true,
+          "phic": true,
+          "thmonth": false
+        },
+        {
+          "id": 5,
+          "name": "Allowance",
+          "rate": "Fixed",
+          "amount": 2000,
+          "period1": true,
+          "period2": true,
+          "sss": false,
+          "hdmf": false,
+          "phic": false,
+          "thmonth": false
+        }
+      ],
+      "status": "Active",
+      "dateCreated": "2025-09-20T14:45:00Z",
+      "createdBy": "Misaki, Ren",
+      "remarks": "Remarks"
+    },
+    {
+      "id": 1,
+      "code": "PPAR002",
+      "name": "Payroll Parameter 2",
+      "payrollItemList": [
+        {
+          "id": 1,
+          "name": "Basic Salary",
+          "rate": "Daily",
+          "amount": 1500,
+          "period1": true,
+          "period2": true,
+          "sss": true,
+          "hdmf": true,
+          "phic": true,
+          "thmonth": true
+        },
+        {
+          "id": 2,
+          "name": "Overtime Pay",
+          "rate": "Hourly",
+          "amount": 250,
+          "period1": true,
+          "period2": true,
+          "sss": false,
+          "hdmf": false,
+          "phic": true,
+          "thmonth": false
+        },
+        {
+          "id": 3,
+          "name": "Night Differential",
+          "rate": "Hourly",
+          "amount": 100,
+          "period1": true,
+          "period2": true,
+          "sss": false,
+          "hdmf": false,
+          "phic": false,
+          "thmonth": false
+        },
+        {
+          "id": 4,
+          "name": "Holiday Pay",
+          "rate": "Daily",
+          "amount": 1800,
+          "period1": true,
+          "period2": false,
+          "sss": true,
+          "hdmf": true,
+          "phic": true,
+          "thmonth": false
+        },
+        {
+          "id": 5,
+          "name": "Allowance",
+          "rate": "Fixed",
+          "amount": 2000,
+          "period1": true,
+          "period2": true,
+          "sss": false,
+          "hdmf": false,
+          "phic": false,
+          "thmonth": false
+        }
+      ],
+      "status": "Active",
+      "dateCreated": "2025-09-20T14:45:00Z",
+      "createdBy": "Misaki, Ren",
+      "remarks": "Remarks"
+    }
+  ]
+}

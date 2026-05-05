@@ -1,0 +1,9 @@
+.container {
+  @apply w-full flex flex-row justify-between align-middle rounded-md border-[1px] border-[#a8a8a8] overflow-hidden;
+}
+.refreshContainer {
+  @apply w-full h-full;
+}
+.refreshBtn {
+  @apply text-[#6d6d6d] border-[#a8a8a8];
+}

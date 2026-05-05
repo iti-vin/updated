@@ -1,0 +1,8 @@
+.input {
+  @apply text-[#969696] focus:border-[var(--color-focus)] text-base mt-1;
+}
+
+.input::placeholder {
+  @apply text-[#969696];
+  @apply border border-[var(--border)] text-base;
+}

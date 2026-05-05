@@ -1,0 +1,11 @@
+.container-carousel {
+  @apply w-full h-auto rounded-2xl py-4;
+}
+
+.unselected {
+  @apply bg-[#E8F7FC] items-center container-carousel;
+}
+
+.selected {
+  @apply bg-[#559CDA] items-center container-carousel;
+}

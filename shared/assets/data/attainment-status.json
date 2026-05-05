@@ -1,0 +1,6 @@
+{
+  "attainmentStatus": [
+    { "id": 1, "name": "Undergraduate" },
+    { "id": 2, "name": "Graduate" }
+  ]
+}

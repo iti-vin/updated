@@ -1,0 +1,28 @@
+:root {
+  --text: #6d6d6d;
+  --border: #a8a8a8;
+  --disabledText: #969696;
+  --disabledBg: #eeeeee;
+  --white: #ffff;
+}
+.input {
+  @apply rounded-lg text-base;
+}
+
+.input::placeholder {
+  @apply text-[#969696] font-medium text-base  border border-[#cfd5da];
+}
+
+.label {
+  @apply text-[var(--text)] text-base font-medium mb-2 leading-[18px];
+}
+
+.enableInput {
+  @apply bg-[var(--white)] text-[var(--text)] rounded-lg text-base;
+}
+.disabledInput {
+  @apply bg-[var(--disabledBg)] text-[var(--disabledText)] rounded-lg text-base;
+}
+.disabledInput:focus {
+  @apply border border-[#cfd5da];
+}

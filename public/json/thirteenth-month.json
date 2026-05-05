@@ -1,0 +1,68 @@
+{
+  "items": [
+    {
+      "id": 1,
+      "documentNo": "DOC-2025-001",
+      "group": "All",
+      "coverageDate": { "DateFrom": "2025-08-01T10:30:00Z", "DateTo": "2025-08-15T10:30:00Z" },
+      "releaseDate": "2025-06-20T00:00:00Z",
+      "policy": "Follow",
+      "absences": false,
+      "undertime": false,
+      "tardiness": false,
+      "datePosted": "2025-10-21",
+      "transactionDate": "2025-10-15",
+      "createdBy": "Franco D.",
+      "remarks": "Processed for mid-month payout",
+      "status": "Completed"
+    },
+    {
+      "id": 2,
+      "documentNo": "DOC-2025-002",
+      "group": "Non-confidential",
+      "coverageDate": { "DateFrom": "2025-06-01T10:30:00Z", "DateTo": "2025-06-15T10:30:00Z" },
+      "releaseDate": "2025-08-20T00:00:00Z",
+      "policy": "Override",
+      "absences": true,
+      "undertime": false,
+      "tardiness": false,
+      "datePosted": "2025-10-21T00:00:00Z",
+      "transactionDate": "2025-10-15T00:00:00Z",
+      "createdBy": "Maria S.",
+      "remarks": "Includes final pay adjustments",
+      "status": "Posted"
+    },
+    {
+      "id": 3,
+      "documentNo": "DOC-2025-003",
+      "group": "All",
+      "coverageDate": { "DateFrom": "2025-01-01T10:30:00Z", "DateTo": "2025-02-15T10:30:00Z" },
+      "releaseDate": "2025-10-20T00:00:00Z",
+      "policy": "Override",
+      "absences": false,
+      "undertime": true,
+      "tardiness": false,
+      "datePosted": "2025-10-21T00:00:00Z",
+      "transactionDate": "2025-10-15T00:00:00Z",
+      "createdBy": "Jasmine C.",
+      "remarks": "Pending HR review",
+      "status": "Cancelled"
+    },
+    {
+      "id": 4,
+      "documentNo": "DOC-2025-004",
+      "group": "Confidential",
+      "coverageDate": { "DateFrom": "2025-06-03T10:30:00Z", "DateTo": "2025-04-15T10:30:00Z" },
+      "releaseDate": "2025-05-20T00:00:00Z",
+      "policy": "Override",
+      "absences": false,
+      "undertime": true,
+      "tardiness": true,
+      "datePosted": "2025-10-21T00:00:00Z",
+      "transactionDate": "2025-01-15T00:00:00Z",
+      "createdBy": "Carlos M.",
+      "remarks": "Multiple attendance issues",
+      "status": "Failed"
+    }
+  ]
+}

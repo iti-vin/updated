@@ -1,0 +1,31 @@
+{
+  "items": [
+    {
+      "documentNo": "DOC-0001",
+      "dateTransaction": "2025-09-22",
+      "code": "LV001",
+      "name": "Vacation Leave",
+      "remarks": "Annual leave request",
+      "docStatus": "Filed",
+      "referenceNo": "001"
+    },
+    {
+      "documentNo": "DOC-0002",
+      "dateTransaction": "2025-09-21",
+      "code": "LV002",
+      "name": "Sick Leave",
+      "remarks": "Medical certificate attached",
+      "docStatus": "Approved",
+      "referenceNo": "002"
+    },
+    {
+      "documentNo": "DOC-0003",
+      "dateTransaction": "2025-09-20",
+      "code": "OB001",
+      "name": "Official Business",
+      "remarks": "Meeting with client",
+      "docStatus": "Cancelled",
+      "referenceNo": "003"
+    }
+  ]
+}

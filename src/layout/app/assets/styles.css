@@ -1,0 +1,23 @@
+.custom-gradient {
+  background-image: linear-gradient(to right, #559cda, #7badff, #ffb58d, #ed8028);
+}
+
+.br-gradient {
+  background-image: linear-gradient(to right, #559cda, #7badff, #ffb58d, #ed8028);
+}
+
+.btn-tab.mantine-Tabs-tab[tabindex="0"] {
+  @apply custom-gradient font-bold rounded-md border-2 border-b-2 border-blue-700;
+}
+.btn-tab.mantine-Menu-item[role="menuitem"]:hover {
+  @apply custom-gradient text-white font-bold;
+}
+.module:hover {
+  @apply custom-gradient text-white font-bold rounded-lg;
+}
+.module-active {
+  @apply custom-gradient text-white font-bold;
+}
+.flex-menu {
+  @apply flex flex-row gap-2 py-1.5 w-full;
+}

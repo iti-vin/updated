@@ -1,0 +1,44 @@
+{
+  "compilerOptions": {
+    "target": "ESNext",
+    "useDefineForClassFields": true,
+    "lib": ["DOM", "DOM.Iterable", "ESNext"],
+    "allowJs": true,
+    "skipLibCheck": true,
+    "esModuleInterop": true,
+    "allowSyntheticDefaultImports": true,
+    "strict": true,
+    "forceConsistentCasingInFileNames": true,
+    "module": "ESNext",
+    "moduleResolution": "bundler",
+    "resolveJsonModule": true,
+    "isolatedModules": true,
+    "noEmit": true,
+    "jsx": "react-jsx",
+    /* Bundler mode */
+    "allowImportingTsExtensions": true,
+
+    /* Linting */
+    "noUnusedLocals": true,
+    "noUnusedParameters": true,
+    "noFallthroughCasesInSwitch": true,
+
+    // "baseUrl": "./",
+    "paths": {
+      "@/*": ["./src/*"],
+      "@shared/*": ["./shared/*"],
+      "@public/*": ["./public/*"],
+      "shared/*": ["./shared/*"],
+      "public/*": ["./public/*"],
+      "src/*": ["./src/*"]
+    }
+  },
+  "include": [
+    "src",
+    "shared",
+    "trash",
+    "shared/api/lookups/accountTypes.ts",
+    "src/modules/employee-management/201Files/components/Modal/dialog/.tsx"
+  ],
+  "references": [{ "path": "./tsconfig.node.json" }]
+}

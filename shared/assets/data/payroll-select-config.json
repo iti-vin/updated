@@ -1,0 +1,84 @@
+{
+  "payrollParameter": [
+    {
+      "id": 1,
+      "name": "392.5 - working days in a year, 9.6 hours per day",
+      "code": "392.5/9.6"
+    },
+    {
+      "id": 2,
+      "name": "392.5 - working days in a year, 9.0 hours per day",
+      "code": "392.5/9"
+    }
+  ],
+  "paymentMode": [
+    {
+      "id": 1,
+      "name": "Cash"
+    },
+    {
+      "id": 2,
+      "name": "Check"
+    },
+    {
+      "id": 3,
+      "name": "Cash Card"
+    },
+    {
+      "id": 4,
+      "name": "Savings"
+    }
+  ],
+  "acccountType": [
+    {
+      "id": 1,
+      "name": "Expenses",
+      "code": "EXP"
+    },
+    {
+      "id": 2,
+      "name": "Asset",
+      "code": "ASS"
+    },
+    {
+      "id": 3,
+      "name": "Liabilities",
+      "code": "LIA"
+    },
+    {
+      "id": 4,
+      "name": "Equity",
+      "code": "EQU"
+    },
+    {
+      "id": 5,
+      "name": "Revenues",
+      "code": "REV"
+    }
+  ],
+  "currency": [
+    {
+      "id": 1,
+      "name": "European euro",
+      "code": "EUR"
+    },
+    {
+      "id": 10,
+      "name": "Philippine peso",
+      "code": "PHP"
+    }
+  ],
+
+  "bank": [
+    {
+      "id": 1,
+      "name": "Bank of the Philippine Islands",
+      "code": "BPI"
+    },
+    {
+      "id": 2,
+      "name": "BDO Unibank Inc",
+      "code": "BDO"
+    }
+  ]
+}

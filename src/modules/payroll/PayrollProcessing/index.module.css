@@ -1,0 +1,52 @@
+/* INDEX FILE */
+.mainContainer {
+  @apply h-full w-full p-6;
+}
+.container {
+  @apply h-full bg-white p-5 rounded-lg select-none overflow-hidden;
+}
+
+/* NEW RECORD DESIGN */
+.baseCheckBoxClass {
+  @apply w-full flex flex-row px-4 py-2 rounded-md items-center;
+}
+.activeCheckBox {
+  @apply border-[2px] border-[#559cda];
+}
+.inactiveCheckBox {
+  @apply border-[1px] border-[#A8A8A8];
+}
+.disabledCheckBox {
+  @apply border-[1px] border-[#6d6d6d] bg-[#eeeeee];
+}
+
+/*  VIEW RECORD DESIGN */
+.viewRecordContainer {
+  @apply flex flex-col gap-0 w-full h-full p-0 text-[#6d6d6d];
+}
+.overviewContainer {
+  @apply flex flex-col md:flex-row gap-6 h-full;
+}
+.reportContainer {
+  @apply flex flex-col gap-6 h-full w-full;
+}
+
+.halfContainer {
+  @apply w-full md:w-1/2 flex flex-col gap-2 items-start justify-between;
+}
+.fitContainer {
+  @apply h-auto md:h-fit;
+}
+.autoContainer {
+  @apply h-full md:h-auto;
+}
+.borderContainer {
+  @apply border-solid border-0.5 border-[#6d6d6d] p-6 rounded-lg;
+}
+.fieldsContainer {
+  @apply flex flex-col gap-4 w-full h-full pt-3;
+}
+
+.headerLabel {
+  @apply font-bold text-center md:text-start text-[#6d6d6d];
+}

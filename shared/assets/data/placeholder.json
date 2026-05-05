@@ -1,0 +1,586 @@
+{
+  "placeholder": {
+    "lastName": {
+      "label": "Last Name",
+      "placeholder": "Enter last name"
+    },
+    "firstName": {
+      "label": "First Name",
+      "placeholder": "Enter first name"
+    },
+    "middleName": {
+      "label": "Middle Name",
+      "placeholder": "Enter middle name"
+    },
+    "name": {
+      "label": "Name",
+      "placeholder": "Enter name"
+    },
+    "course": {
+      "label": "Course",
+      "placeholder": "Enter course"
+    },
+    "school": {
+      "label": "School",
+      "placeholder": "Enter school"
+    },
+    "attainment": {
+      "label": "Attainment",
+      "placeholder": "Select attainment"
+    },
+    "attainmentStatus": {
+      "label": "Attainment Status",
+      "placeholder": "Enter attainment status"
+    },
+    "yearFrom": {
+      "label": "Year From",
+      "placeholder": "Enter year from"
+    },
+    "yearTo": {
+      "label": "Year To",
+      "placeholder": "Enter year to"
+    },
+    "address": {
+      "label": "Address",
+      "placeholder": "Enter address"
+    },
+    "relationship": {
+      "label": "Relationship",
+      "placeholder": "Enter relationship"
+    },
+    "number": {
+      "label": "Number",
+      "placeholder": "Enter number"
+    },
+    "suffix": {
+      "label": "Suffix",
+      "placeholder": "Enter suffix"
+    },
+    "placeOfBirth": {
+      "label": "Place of Birth",
+      "placeholder": "Enter place of birth"
+    },
+    "dateOfBirth": {
+      "label": "Date of Birth",
+      "placeholder": "Select date"
+    },
+
+    "civilStatus": {
+      "label": "Civil Status",
+      "placeholder": "Select civil status"
+    },
+    "citizenship": {
+      "label": "Citizenship",
+      "placeholder": "Select citizenship"
+    },
+    "religion": {
+      "label": "Religion",
+      "placeholder": "Select region"
+    },
+    "bloodType": {
+      "label": "Blood Type",
+      "placeholder": "Select bloodType"
+    },
+    "mobileNumber": {
+      "label": "Mobile No.",
+      "placeholder": "Enter mobile no.",
+      "format": "xxx xxx xxxx"
+    },
+    "telephoneNumber": {
+      "label": "Telephone No.",
+      "placeholder": "Enter telephone no.",
+      "format": "xx xxxx xxxx"
+    },
+    "emailAddress": {
+      "label": "Email Address",
+      "placeholder": "Enter email address"
+    },
+
+    "houseNumber": {
+      "label": "House No.",
+      "placeholder": "Enter house no."
+    },
+    "streetName": {
+      "label": "Street Name",
+      "placeholder": "Enter street name"
+    },
+    "subdivision": {
+      "label": "Subdivision",
+      "placeholder": "Enter subdivision"
+    },
+    "barangay": {
+      "label": "Barangay",
+      "placeholder": "Enter barangay"
+    },
+    "city": {
+      "label": "City",
+      "placeholder": "Enter city"
+    },
+    "zipCode": {
+      "label": "Zip Code",
+      "placeholder": "Enter zip code",
+      "enterPlaceholder": "Enter zip code",
+      "selectPlaceholder": "Select zip code"
+    },
+    "employeeCode": {
+      "label": "Employee Code",
+      "placeholder": "Enter employee code"
+    },
+    "employeeStatus": {
+      "label": "Employee Status",
+      "placeholder": "Select employee status"
+    },
+    "salary": {
+      "label": "Salary",
+      "placeholder": "Enter salary"
+    },
+    "positon": {
+      "label": "Position",
+      "placeholder": "Enter position"
+    },
+    "startDate": {
+      "label": "Start Date",
+      "placeholder": "Select start date"
+    },
+    "endDate": {
+      "label": "End Date",
+      "placeholder": "Select end date"
+    },
+    "company": {
+      "label": "Company",
+      "placeholder": "Select company"
+    },
+    "branch": {
+      "label": "Branch",
+      "placeholder": "Select branch",
+      "selectPlaceholder": "Select branch",
+      "enterPlaceholder": "Enter branch"
+    },
+    "division": {
+      "label": "Division",
+      "placeholder": "Select division"
+    },
+    "department": {
+      "label": "Department",
+      "placeholder": "Select department"
+    },
+    "section": {
+      "label": "Section",
+      "placeholder": "Select section"
+    },
+    "positionLevel": {
+      "label": "Position Level",
+      "placeholder": "Select position level"
+    },
+    "positionGroup": {
+      "label": "Position Group",
+      "placeholder": "Select position group"
+    },
+    "action": {
+      "label": "Action",
+      "placeholder": "Select action"
+    },
+    "designation": {
+      "label": "Designation",
+      "placeholder": "Select designation"
+    },
+    "accessNumber": {
+      "label": "Access No.",
+      "placeholder": "Enter access no."
+    },
+    "payrollGroup": {
+      "label": "Payroll Group",
+      "placeholder": "Select payroll group"
+    },
+    "unionMember": {
+      "label": "Union Member",
+      "placeholder": "Select union member"
+    },
+    "requiredToLog": {
+      "label": "Required to Log",
+      "placeholder": "Select option"
+    },
+    "paymentFrequency": {
+      "label": "Payment Frequency",
+      "placeholder": "Select payment frequency"
+    },
+    "monthlyRate": {
+      "label": "Monthly Rate",
+      "placeholder": "Enter monthly rate"
+    },
+    "dailyRate": {
+      "label": "Daily Rate",
+      "placeholder": "Enter daily rate"
+    },
+    "hourlyRate": {
+      "label": "Hourly Rate",
+      "placeholder": "Enter hourly rate"
+    },
+    "taxExemption": {
+      "label": "Tax Exemption",
+      "placeholder": "Select tax exemption"
+    },
+    "payrollParameter": {
+      "label": "Payroll Parameter",
+      "placeholder": "Select payroll parameter"
+    },
+    "paymentMode": {
+      "label": "Payment Mode",
+      "placeholder": "Select payment mode"
+    },
+    "bank": {
+      "label": "Bank",
+      "placeholder": "Select bank"
+    },
+    "accountType": {
+      "label": "Account Type",
+      "placeholder": "Select account type"
+    },
+    "accountNumber": {
+      "label": "Account No.",
+      "placeholder": "Enter account no."
+    },
+    "scheduler": {
+      "label": "Scheduler",
+      "placeholder": "Select scheduler"
+    },
+    "schedule": {
+      "label": "Schedule",
+      "placeholder": "Select schedule"
+    },
+    "weekDays": {
+      "label": "Days of the Week",
+      "placeholder": "Select days of the week"
+    },
+    "approver": {
+      "label": "Approver",
+      "placeholder": "Select approver"
+    },
+    "setupLevel": {
+      "label": "Setup Level",
+      "placeholder": "Select setup level"
+    },
+
+    "paymentScheme": {
+      "label": "Payment Scheme",
+      "placeholder": "Select payment scheme"
+    },
+
+    "reviewer": {
+      "label": "Reviewer",
+      "placeholder": "Select reviewer"
+    },
+    "nationality": {
+      "label": "Nationality",
+      "placeholder": "Select nationality"
+    },
+    "gender": {
+      "label": "Gender",
+      "placeholder": "Select gender"
+    },
+    "weight": {
+      "label": "Weight",
+      "placeholder": "Enter weight"
+    },
+    "height": {
+      "label": "Height",
+      "placeholder": "Enter height"
+    },
+    "presentAddress": {
+      "label": "Present Address",
+      "placeholder": "Enter present Address"
+    },
+    "permanentAddress": {
+      "label": "Permanent Address",
+      "placeholder": "Enter permanent address",
+      "description": "Same as above"
+    },
+    "landline": {
+      "label": "Landline",
+      "placeholder": "Enter landline",
+      "format": "xx xxxx xxxx"
+    },
+    "sssNo": {
+      "label": "SSS No.",
+      "placeholder": "Enter SSS no."
+    },
+    "hdmfNo": {
+      "label": " HDMF No.",
+      "placeholder": "Enter HDMF no."
+    },
+    "philHealthNo": {
+      "label": "PhilHealth No.",
+      "placeholder": "Enter PhilHealth no."
+    },
+    "gsisNo": {
+      "label": "GSIS No.",
+      "placeholder": "Enter SSS no."
+    },
+    "driverLicense": {
+      "label": "Driver's License No.",
+      "placeholder": "Enter driver's license no."
+    },
+    "tinNo": {
+      "label": "TIN No.",
+      "placeholder": "Enter TIN no."
+    },
+    "passport": {
+      "label": "Passport No.",
+      "placeholder": "Enter passport no."
+    },
+    "rdoNo": {
+      "label": "RDO No.",
+      "placeholder": "Enter RDO no."
+    },
+    "spouseName": {
+      "label": "Spouse's Name",
+      "placeholder": "Enter spouse's name"
+    },
+    "spouseBirthdate": {
+      "label": "Spouse's Birthdate",
+      "placeholder": "Enter spouse's birthdate"
+    },
+    "spouseOccupation": {
+      "label": "Spouse's Occupation",
+      "placeholder": "Enter spouse's occupation"
+    },
+    "spouseEmployer": {
+      "label": "Spouse's Employer",
+      "placeholder": "Enter spouse's employer"
+    },
+    "fatherEmployer": {
+      "label": "Father's Employer",
+      "placeholder": "Enter father's employer"
+    },
+    "motherEmployer": {
+      "label": "Mother's Employer",
+      "placeholder": "Enter mother's employer"
+    },
+    "fatherName": {
+      "label": "Father's Name",
+      "placeholder": "Enter father's name"
+    },
+    "fatherBirthdate": {
+      "label": "Father's Bithdate",
+      "placeholder": "Enter father's bithdate"
+    },
+    "fatherOccupation": {
+      "label": "Father'sOccupation",
+      "placeholder": "Enter father's occupation"
+    },
+    "motherName": {
+      "label": "Mother's Name",
+      "placeholder": "Enter mother's name"
+    },
+    "motherBirthdate": {
+      "label": "Mother's Bithdate",
+      "placeholder": "Enter mother's bithdate"
+    },
+    "motherOccupation": {
+      "label": "Mother'sOccupation",
+      "placeholder": "Enter mother's occupation"
+    },
+    "employerType": {
+      "label": "Employer Type",
+      "placeholder": "Select employer type"
+    },
+    "currency": {
+      "label": "Currency",
+      "placeholder": "Select currency"
+    },
+    "minimumWageEarner": {
+      "label": "Minimum Wage Earner",
+      "placeholder": "Select minimum wage earner"
+    },
+    "holdSalary": {
+      "label": "Hold Salary",
+      "placeholder": "Select hold Salary"
+    },
+    "onHoldDate": {
+      "label": "On Hold Date",
+      "placeholder": "Select on hold date"
+    },
+    "timeOption": {
+      "label": "Time Option",
+      "placeholder": "Select time option"
+    },
+    "gracePeriod": {
+      "label": "Grace Period",
+      "placeholder": "Select grace period"
+    },
+    "minutes": {
+      "label": "Minutes",
+      "placeholder": "Select minutes"
+    },
+    "teamAccess": {
+      "noAccess": "No acccess to team information",
+      "label": "Allow Access to Teams"
+    },
+    "selectMembersFrom": {
+      "label": "Select Members From:",
+      "placeholder": "Select members from"
+    },
+    "selectDepartmentsFrom": {
+      "label": "Select Departments From:",
+      "placeholder": "Select departments from"
+    },
+    "filterBy": {
+      "label": "Filter By",
+      "placeholder": "Select filter"
+    },
+    "selectValue": {
+      "label": "Select Value",
+      "placeholder": "Select value"
+    },
+    "documentNo": {
+      "label": "Document No.",
+      "placeholder": "Enter document no."
+    },
+
+    "docStatus": {
+      "label": "Status.",
+      "placeholder": "Select status"
+    },
+    "employeeName": {
+      "label": "Employee Name",
+      "placeholder": "Enter employee name"
+    },
+    "transactionDate": {
+      "label": "Transaction Date",
+      "placeholder": "Select transaction date"
+    },
+    "status": {
+      "label": "Status",
+      "placeholder": "Select status"
+    },
+    "cosPeriod": {
+      "label": "COS Period",
+      "placeholder": "Select COS Period"
+    },
+    "requestSchedule": {
+      "label": "Request Schedule",
+      "placeholder": "Select schedule",
+      "code": "schedule"
+    },
+    "isRestDay": {
+      "label": "Rest Day",
+      "placeholder": "Mark this as a Rest Day"
+    },
+    "referenceNo": {
+      "label": "Reference No.",
+      "placeholder": "Enter reference no."
+    },
+    "reason": {
+      "label": "Reason",
+      "placeholder": "Enter reason",
+      "name": "Reason"
+    },
+    "reasonForLeaving": {
+      "label": "Reason for Leaving",
+      "placeholder": "Enter reason for leaving",
+      "name": "reasonForLeaving"
+    },
+
+    "attachment": {
+      "label": "Attachment"
+    },
+    "endorsementReason": {
+      "label": "Endorsement Reason",
+      "description": "Endorsement By:"
+    },
+    "approvedBy": {
+      "label": "Approval Reason",
+      "description": "Approved By:"
+    },
+    "cancelationReason": {
+      "label": "Cancellation Reason",
+      "description": "Cancelled By:"
+    },
+    "detailedInfo": {
+      "label": "Detailed Information"
+    },
+    "generalInfo": {
+      "label": "General Information"
+    },
+    "logType": {
+      "label": "Log Type",
+      "placeholder": "Select log type"
+    },
+    "logTime": {
+      "label": "Log Time",
+      "placeholder": "Select log time"
+    },
+    "processBy": {
+      "label": "Processed By",
+      "placeholder": "Enter processed by"
+    },
+    "missedLogDate": {
+      "label": "Missed Log Date",
+      "placeholder": "Select missed log date"
+    },
+    "missedLogPeriod": {
+      "label": "Missed Log Period",
+      "placeholder": "Select missed log period"
+    },
+    "branchCode": {
+      "label": "Branch Code",
+      "placeholder": "Select branch code"
+    },
+    "obPeriod": {
+      "label": "OB Period",
+      "placeholder": "Select OB period"
+    },
+    "transactionPeriod": {
+      "label": "Transaction Period",
+      "placeholder": "Select transaction period"
+    },
+    "location": {
+      "label": "Location",
+      "placeholder": "Select location"
+    },
+    "obTimeIn": {
+      "label": "OB Time In",
+      "placeholder": "Select time in"
+    },
+    "obTimeOut": {
+      "label": "OB Time Out",
+      "placeholder": "Select time out"
+    },
+    "obTime": {
+      "label": "OB Time"
+    },
+
+    "obTimeInOut": {
+      "label": "OB Time In and Out"
+    },
+    "shiftType": {
+      "label": "Shift Type",
+      "placeholder": "Select shift type"
+    },
+    "timeIn": {
+      "label": "Time In",
+      "placeholder": "Select time in"
+    },
+    "timeOut": {
+      "label": "Time Out",
+      "placeholder": "Select time out"
+    },
+    "breakIn": {
+      "label": "Break In",
+      "placeholder": "Select break in"
+    },
+    "breakOut": {
+      "label": "Break Out",
+      "placeholder": "Select break out"
+    },
+    "homePhoneNo": {
+      "label": "Home Phone No.",
+      "placeholder": "Enter phone no.",
+      "format": "xx xxxx xxxx"
+    },
+    "fileType": {
+      "label": "File Type",
+      "placeholder": "Select file type"
+    }
+  }
+}

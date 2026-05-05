@@ -1,0 +1,3 @@
+.header {
+  @apply text-[#6d6d6d] font-medium text-[15px] bg-gray-100;
+}

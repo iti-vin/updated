@@ -1,0 +1,16 @@
+{
+  "religion": [
+    {
+      "id": 19,
+      "name": "Seventh Day Adventist"
+    },
+    {
+      "id": 20,
+      "name": "Catholic"
+    },
+    {
+      "id": 21,
+      "name": "Iglesia ni Cristo"
+    }
+  ]
+}

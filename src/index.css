@@ -1,0 +1,425 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@font-face {
+  font-family: "Poppins";
+  src: url("/fonts/Poppins/Poppins-Regular.ttf") format("truetype");
+  font-style: normal;
+}
+
+:root {
+  --font-family-base: "Poppins", sans-serif;
+  --primary-blue: #559cda;
+  --ocean-blue: #5bc0de;
+  --light-blue: #ebf6fa;
+  --clean-white: #ffff;
+  --secondary-orange: #ff7821;
+  --pastel-orange: #f0ad4e;
+  --orange-alert: #ffa11f;
+  --light-orange-alert: #fff4e5;
+  --light-orange: #ffe4cc;
+  --black: #111827;
+  --dark-gray: #6d6d6d;
+  --gray: #a8a8a8;
+  --medium-gray: #aab7b8;
+  --light-gray: #f5f5f5;
+  --lightest-gray: #ccd2d9;
+  --grayish: #969696;
+  --dirtyWhite: #eeeeee;
+  --white: #ffff;
+  --gray-border: #ced4da;
+  --color-pill: #d9d9d9;
+  --border-light: #cccccc;
+  --input-border: #cfd5da;
+  --border-error: #ff4b34;
+  --red: #d9534f;
+  --violet: #af7ac5;
+  --dark-violet: #8e44ad;
+  --cyan-green: #48c9b0;
+  --green: #5cb85c;
+  --dark-green: #1e8449;
+  --light-text: #a0a8ac;
+
+  --default-schedule: #f4d555;
+  --work-schedule: #8f8cff;
+  --change-schedule: #ffb24a;
+  --warning-red: #ff4b34;
+  --holiday: #ff7a6e;
+  --rest-day: #9a9a9a;
+  --leave: #ff6fb5;
+  --no-logs: #e5533d;
+  --overtime: #3f9dff;
+  --work-hours: #4fbf73;
+  --break-hours: #2e8b57;
+  --night-diff: #7986cb;
+  --night-diff-ot: #5c6bc0;
+
+  --mobile-gradient: linear-gradient(to right, #72a7ff, #dbbfd3, #ff9c66);
+  --linear-gradient: linear-gradient(to right, #0078eb, #4491ff, #ffa250, #ff7800);
+  --hrdotnet-gradient: linear-gradient(to right, #559cda, #7badff, #ffb58d, #ed8028);
+}
+
+body {
+  font-family: var(--font-family-base);
+}
+
+input::placeholder,
+textarea::placeholder,
+select::placeholder,
+[data-mantine-input-placeholder],
+[data-mantine-select-placeholder],
+[data-mantine-multi-select-placeholder],
+[data-mantine-autocomplete-placeholder],
+[data-mantine-date-input-placeholder],
+[data-mantine-date-range-input-placeholder],
+[data-mantine-time-input-placeholder],
+[data-mantine-time-range-input-placeholder] {
+  font-family: var(--font-family-base) !important;
+}
+
+.custom-gradient {
+  background-image: linear-gradient(to right, #559cda, #7badff, #ffb58d, #ed8028);
+}
+
+button.mantine-Pagination-control[data-active="true"] {
+  @apply bg-[#559CDA] text-white;
+}
+button.mantine-Pagination-control {
+  @apply bg-[#F5F5F5] border-[#EEEEEE] text-[#6D6D6D];
+}
+
+div.mantine-Indicator-indicator[data-with-label="true"] {
+  font-size: 12px;
+  border-radius: 20px;
+  height: 25px;
+  width: 25px;
+}
+
+thead .mantine-Table-tr {
+  border-bottom: 2px solid #9f9f9f;
+}
+
+thead .mantine-Table-tr .mantine-Table-th {
+  /* color: #6d6d6d99;
+  font-weight: 600;
+  font-size: 15px; */
+}
+
+tbody .mantine-Table-tr.mantine-datatable-row .mantine-Table-td {
+  color: #00000099;
+  font-weight: 500;
+  font-size: 13px;
+}
+
+/* tbody .mantine-Table-tr.mantine-datatable-row:hover {
+  background-color: #e7f0f8;
+} */
+button:focus {
+  outline: none !important;
+  box-shadow: none !important;
+}
+
+/* .mantine-Checkbox-input {
+  border: 2px solid #9f9f9f;
+} */
+
+body {
+  background-color: #e6f2fc;
+  font-family: "Poppins";
+}
+
+.mantine-AppShell-header {
+  @apply flex justify-between;
+}
+
+.mantine-AppShell-main {
+  @apply bg-[#E6F2FC] relative w-full;
+}
+
+.mantine-AppShell-navbar {
+  @apply h-screen;
+}
+
+/* Select */
+/* .mantine-Select-input, */
+/* DatePicker */
+/* .mantine-DatePickerInput-input, */
+/* Textarea */
+/* .mantine-Textarea-input, */
+/* Text */
+/* .mantine-TextInput-input, */
+/* Date */
+/* .mantine-DateInput-input, */
+/* Time */
+/* .mantine-TimeInput-input {  */
+/* @apply text-[#6d6d6d]; */
+/* } */
+
+.mantine-Input-wrapper[data-disabled="true"] {
+  @apply border-[1px] border-[#A8A8A8] rounded-lg;
+}
+
+/* printing pdf container */
+@media print {
+  body * {
+    visibility: hidden;
+  }
+
+  .print-container,
+  .print-container * {
+    visibility: visible;
+  }
+
+  .mantine-ScrollArea-root,
+  .mantine-ScrollArea-viewport {
+    height: auto !important;
+    overflow: visible !important;
+  }
+
+  .print-container {
+    visibility: visible;
+    position: relative;
+    width: 100%;
+    padding: 50px;
+    border-radius: 10px;
+    background-color: white;
+  }
+
+  .print-page {
+    page-break-after: always;
+    break-after: page;
+  }
+
+  .print-page:last-child {
+    page-break-after: auto;
+  }
+  .no-print {
+    display: none !important;
+  }
+
+  @page {
+    size: portrait;
+    margin: 1cm;
+  }
+}
+
+/* ❶  Hide the column by default */
+.dt-select-col {
+  opacity: 0; /* fully transparent */
+  width: 0; /* collapses the column */
+  pointer-events: none; /* ignore clicks while hidden */
+  transition:
+    opacity 150ms ease,
+    width 150ms ease;
+}
+
+/* ❷  Show it when the row is hovered */
+/* .mantine-DataTable-row:hover .dt-select-col {
+  opacity: 1;
+  width: 2.625rem;
+  pointer-events: auto;
+} */
+
+/* ❸  Keep it visible once the row (or header) is selected */
+.dt-select-col input[type="checkbox"]:checked {
+  opacity: 1;
+  width: 2.625rem;
+  pointer-events: auto;
+}
+
+html {
+  line-height: 1.15;
+  -webkit-text-size-adjust: 100%;
+}
+
+body {
+  margin: 0;
+}
+
+main {
+  display: block;
+}
+h1 {
+  font-size: 2em;
+  margin: 0.67em 0;
+}
+
+hr {
+  box-sizing: content-box;
+  height: 0;
+  overflow: visible;
+}
+
+pre {
+  font-family: monospace, monospace;
+  font-size: 1em;
+}
+
+a {
+  background-color: transparent;
+}
+
+abbr[title] {
+  border-bottom: none;
+  text-decoration: underline;
+  text-decoration: underline dotted;
+}
+
+b,
+strong {
+  font-weight: bolder;
+}
+
+code,
+kbd,
+samp {
+  font-family: monospace, monospace;
+  font-size: 1em;
+}
+
+small {
+  font-size: 80%;
+}
+
+sub,
+sup {
+  font-size: 75%;
+  line-height: 0;
+  position: relative;
+  vertical-align: baseline;
+}
+
+sub {
+  bottom: -0.25em;
+}
+
+sup {
+  top: -0.5em;
+}
+
+img {
+  border-style: none;
+}
+
+button,
+input,
+optgroup,
+select,
+textarea {
+  font-family: inherit;
+  font-size: 100%;
+  line-height: 1.15;
+  margin: 0;
+}
+
+button,
+input {
+  overflow: visible;
+}
+
+button,
+select {
+  text-transform: none;
+}
+
+button,
+[type="button"],
+[type="reset"],
+[type="submit"] {
+  -webkit-appearance: button;
+}
+
+button::-moz-focus-inner,
+[type="button"]::-moz-focus-inner,
+[type="reset"]::-moz-focus-inner,
+[type="submit"]::-moz-focus-inner {
+  border-style: none;
+  padding: 0;
+}
+
+button:-moz-focusring,
+[type="button"]:-moz-focusring,
+[type="reset"]:-moz-focusring,
+[type="submit"]:-moz-focusring {
+  outline: 1px dotted ButtonText;
+}
+
+fieldset {
+  padding: 0.35em 0.75em 0.625em;
+}
+
+legend {
+  box-sizing: border-box;
+  color: inherit;
+  display: table;
+  max-width: 100%;
+  padding: 0;
+  white-space: normal;
+}
+
+progress {
+  vertical-align: baseline;
+}
+
+textarea {
+  overflow: auto;
+}
+
+[type="checkbox"],
+[type="radio"] {
+  box-sizing: border-box;
+  padding: 0;
+}
+
+[type="number"]::-webkit-inner-spin-button,
+[type="number"]::-webkit-outer-spin-button {
+  height: auto;
+}
+
+[type="search"] {
+  -webkit-appearance: textfield;
+  outline-offset: -2px;
+}
+
+[type="search"]::-webkit-search-decoration {
+  -webkit-appearance: none;
+}
+
+::-webkit-file-upload-button {
+  -webkit-appearance: button;
+  font: inherit;
+}
+
+details {
+  display: block;
+}
+
+summary {
+  display: list-item;
+}
+
+template {
+  display: none;
+}
+
+[hidden] {
+  display: none;
+}
+
+/* Pagination text */
+.mantine-datatable-pagination-text {
+  color: var(--dark-gray) !important;
+}
+
+.bg-for-sizing {
+  @apply bg-blue-200 sm:bg-green-200 md:bg-red-200 lg:bg-orange-200 xl:bg-purple-200 2xl:bg-yellow-200;
+}
+
+.filter-container-height {
+  @apply max-h-12;
+}
+
+.flex-row-gap {
+  @apply gap-4;
+}

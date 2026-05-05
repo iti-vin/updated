@@ -1,0 +1,7 @@
+{
+  "payrollGroup": [
+    { "id": 1, "name": "Confi" },
+    { "id": 2, "name": "Non-Confi" },
+    { "id": 3, "name": "Both" }
+  ]
+}

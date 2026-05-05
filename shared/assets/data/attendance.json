@@ -1,0 +1,8 @@
+{
+  "label": "Attendance",
+  "filingApplication": {
+    "defaultSched": "DEFAULT",
+    "schedAssignment": "SA",
+    "leaveApplication": "Leave Application"
+  }
+}

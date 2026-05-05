@@ -1,0 +1,35 @@
+[
+  {
+    "documentNo": "DocumentNo",
+    "leaveType": "Casual Leave",
+    "actionHistory": "Action History",
+    "date": "2024-09-15",
+    "transactionDate": "2024-09-10",
+    "particular": "Particular",
+    "status": "Approved",
+    "received": "1",
+    "charged": "1"
+  },
+  {
+    "documentNo": "DocumentNo",
+    "leaveType": "Maternity Leave",
+    "actionHistory": "Action History",
+    "date": "2025-03-01",
+    "transactionDate": "2024-10-10",
+    "particular": "Particular",
+    "status": "Approved",
+    "received": "1",
+    "charged": "1"
+  },
+  {
+    "documentNo": "DocumentNo",
+    "leaveType": "Emergency Leave",
+    "actionHistory": "Action History",
+    "date": "2024-10-12",
+    "transactionDate": "2024-10-09",
+    "particular": "Particular",
+    "status": "Approved",
+    "received": "1",
+    "charged": "1"
+  }
+]

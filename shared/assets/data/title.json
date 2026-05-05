@@ -1,0 +1,16 @@
+{
+  "title": {
+    "vacationLeave": {
+      "label": "Vacation Leave"
+    },
+    "sickLeave": {
+      "label": "Sick Leave"
+    },
+    "cto": {
+      "label": "Compensatory Time Off"
+    },
+    "leaveCredits": {
+      "label": "Leave Credits"
+    }
+  }
+}

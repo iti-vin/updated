@@ -1,0 +1,36 @@
+{
+  "employmentStatus": [
+    {
+      "id": 1,
+      "name": "Probationary"
+    },
+    {
+      "id": 2,
+      "name": "Regular"
+    },
+    {
+      "id": 3,
+      "name": "Resigned"
+    },
+    {
+      "id": 4,
+      "name": "Terminated"
+    },
+    {
+      "id": 5,
+      "name": "Contractual"
+    },
+    {
+      "id": 6,
+      "name": "End of Contract"
+    },
+    {
+      "id": 7,
+      "name": "Retired"
+    },
+    {
+      "id": 11,
+      "name": "Separated"
+    }
+  ]
+}

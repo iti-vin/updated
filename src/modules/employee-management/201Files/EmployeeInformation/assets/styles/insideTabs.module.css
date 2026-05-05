@@ -1,0 +1,7 @@
+.tabsList {
+  @apply bg-[var(--light-gray)]  text-[var(--dark-gray)] text-xl p-1 justify-between rounded-lg;
+}
+
+.tabLabel {
+  @apply text-[var(--dark-gray)] data-[active=true]:bg-white data-[active=true]:rounded-lg  data-[active=true]:text-[var(--dark-gray)] data-[active=true]:font-semibold hover:data-[active=true]:bg-gray-50;
+}

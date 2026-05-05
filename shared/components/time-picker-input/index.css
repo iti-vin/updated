@@ -1,0 +1,57 @@
+.mantine-TimePicker-field[data-am-pm="true"] option {
+  display: none !important;
+}
+
+:root {
+  --text: #6d6d6d;
+  --border: #a8a8a8;
+  --disabledText: #969696;
+  --disabledBg: #eeeeee;
+  --white: #ffff;
+}
+.label {
+  @apply text-[var(--text)] font-medium text-base leading-4 mb-2;
+}
+.input {
+  @apply rounded-lg focus:border-[var(--color-focus)] text-[var(dark-gray)];
+}
+
+.enableInput {
+  @apply bg-[var(--white)] text-[#6D6D6D];
+}
+.disabledInput {
+  @apply bg-[var(--disabledBg)] text-[var(--disabledText)];
+}
+
+.mantine-TimePicker-fieldsGroup input {
+  @apply text-sm;
+}
+
+.mantine-TimePicker-dropdown {
+  @apply text-[#6d6d6d];
+}
+
+/* Placeholder color */
+.mantine-TimePicker-fieldsGroup input::placeholder {
+  color: #969696;
+  font-size: 16px;
+  font-weight: 500;
+  opacity: 1;
+}
+
+/* Input text color */
+.mantine-TimePicker-fieldsGroup input {
+  color: #6d6d6d;
+  font-size: 16px;
+}
+
+.mantine-TimePicker-input select,
+.mantine-TimePicker-fieldsGroup select option {
+  color: #6d6d6d;
+  font-size: 16px;
+}
+
+.mantine-TimePicker-fieldsGroup select {
+  color: #6d6d6d;
+  font-size: 16px;
+}

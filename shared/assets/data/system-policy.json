@@ -1,0 +1,40 @@
+{
+  "systemPolicy": {
+    "cosPolicy": {
+      "id": 1,
+      "title": "cos-cutOff-deadline",
+      "value": 5
+    },
+    "ctoPolicy": {
+      "id": 2,
+      "title": "cto-cutOff-deadline",
+      "value": 5
+    },
+    "leavePolicy": {
+      "id": 3,
+      "title": "leave-cutOff-deadline",
+      "value": 5
+    },
+
+    "missedlogPolicy": {
+      "id": 4,
+      "title": "missed-log-cutOff-deadline",
+      "value": 5
+    },
+    "officialBusinessPolicy": {
+      "id": 5,
+      "title": "official-business-cutOff-deadline",
+      "value": 5
+    },
+    "offsetPolicy": {
+      "id": 6,
+      "title": "offset-cutOff-deadline",
+      "value": 5
+    },
+    "overtimePolicy": {
+      "id": 7,
+      "title": "overtime-cutOff-deadline",
+      "value": 5
+    }
+  }
+}

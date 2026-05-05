@@ -1,0 +1,58 @@
+{
+  "fieldErrorMessage": {
+    "passedFilingDeadline": {
+      "message": "Filing deadline has passed. Please file only within the allowed cut-off period."
+    },
+    "closedCutOffPeriod": {
+      "message": "The cut-off period for the selected date has ended. Please submit requests only within the allowed filing period."
+    },
+    "dateFrom": {
+      "required": "Start Date is required.",
+      "description": "Start Date must be before end date."
+    },
+    "dateTo": {
+      "required": "End Date is required.",
+      "description": "End Date must be after start date."
+    },
+    "employee": {
+      "required": "Employee Name is required."
+    },
+    "requestedSchedule": {
+      "required": "Request Schedule is required."
+    },
+    "TimeIn": {
+      "required": "Time In is required."
+    },
+    "TimeOut": {
+      "required": "Time Out is required."
+    },
+    "Location": {
+      "required": "Location is required."
+    },
+    "reason": {
+      "required": "Reason is required.",
+      "minimum": {
+        "value": 8,
+        "description": "Minimum 8 characters required."
+      },
+      "maximum": {
+        "value": 150,
+        "description": "Reason: limited to 150 characters. You have reached the maximum character limit."
+      }
+    },
+    "attachment": {
+      "value": 25,
+      "required": "Attachment is required.",
+      "maximum": "File upload failed. The file size exceeds the limit. Maximum allowed size is 25 MB.",
+      "exceedLimit": "Upload limit exceeded. A maximum of 10 files is allowed.",
+      "notSupported": "Invalid file format. Drag and drop a file in one of the supported formats: .doc, docx, .jpg, .jpeg .png, or .pdf.",
+      "allowedTypes": [
+        "image/jpeg",
+        "image/png",
+        "application/msword",
+        "application/vnd.openxmlformats-officedocument.wordprocessingml.document",
+        "application/pdf"
+      ]
+    }
+  }
+}

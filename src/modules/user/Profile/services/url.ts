@@ -1,0 +1,10 @@
+export const PERSONAL_INFO_URL = `/employee-management/me/profile/personal-information`;
+export const ADDRESS_INFO_URL = `/employee-management/me/profile/addresses`;
+export const IDENTIFICATIONS_INFO_URL = `/employee-management/me/profile/identifications`;
+export const FAMILY_INFO_URL = `/employee-management/me/profile/family`;
+export const CONTACTS_INFO_URL = `/employee-management/me/profile/contacts`;
+export const DEPENDENTS_INFO_URL = `/employee-management/me/profile/dependents`;
+export const EDUCATION_INFO_URL = `/employee-management/me/profile/educational-attainments`;
+export const EMPLOYMENT_INFO_HISTORIES = `/employee-management/me/profile/employment-histories`;
+export const OTHER_INFO_INFORMATION = `/employee-management/me/profile/other-information`;
+export const REQUIREMENTS_INFO_URL = `/employee-management/me/profile/requirements`;

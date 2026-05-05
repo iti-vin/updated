@@ -1,0 +1,37 @@
+:root {
+  --border: #a8a8a8;
+  --tableHead: #eeeeee;
+  --tableBody: #bfbfbf;
+  --tableBorder: #bebebe;
+  ----textInput: #6d6d6d;
+}
+.selectWrapper {
+  @apply flex flex-row items-center border border-[var(--border)] rounded-lg px-3 py-0;
+}
+.selectLabel {
+  @apply text-[#969696] font-medium text-sm leading-6 min-w-fit;
+}
+.selectInput {
+  @apply inline-flex w-full font-medium text-sm text-[#6d6d6d];
+}
+.textInput {
+  @apply border border-[var(--border)] rounded-lg py-[21px] font-medium text-sm text-[#6d6d6d];
+}
+
+.refreshBtn {
+  @apply border border-[var(--border)] flex items-center justify-center rounded-lg leading-6 p-[7px];
+}
+
+.tableWrapper {
+  @apply block border border-[var(--tableBorder)] rounded-md overflow-hidden;
+}
+.tableHead {
+  @apply bg-[#eeeeee];
+}
+.tableTr {
+  @apply text-[var(--tableBody)];
+}
+
+.tableElement thead tr th {
+  @apply bg-[var(--tableHead)] text-white font-semibold;
+}

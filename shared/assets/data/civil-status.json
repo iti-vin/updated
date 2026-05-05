@@ -1,0 +1,20 @@
+{
+  "civilStatus": [
+    {
+      "id": 1,
+      "name": "Single"
+    },
+    {
+      "id": 2,
+      "name": "Married"
+    },
+    {
+      "id": 3,
+      "name": "Widowed"
+    },
+    {
+      "id": 4,
+      "name": "Separated"
+    }
+  ]
+}
